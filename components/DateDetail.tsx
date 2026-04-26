@@ -14,7 +14,7 @@ const isClosed = dayData?.status === 'closed';
         รายละเอียดวันที่ {selectedDate && format(selectedDate, 'd MMMM yyyy', { locale: th })}
       </h2>
       
-      <table className="w-full text-left border-collapse mb-4">
+      <table className="w-full text-left border-collapse mb-4 text-black">
         <thead>
           <tr className="bg-gray-100">
             <th className="p-2 border">ลำดับ</th>
